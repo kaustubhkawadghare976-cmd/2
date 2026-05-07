@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment 2 - Creative Web Concepts</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            background:linear-gradient(135deg,#020617,#0f172a,#1e3a8a);
+            padding:40px;
+            color:white;
+        }
+
+        .container{
+            max-width:1100px;
+            margin:auto;
+        }
+
+        .main-title{
+            text-align:center;
+            font-size:3rem;
+            margin-bottom:40px;
+            font-weight:700;
+            background:linear-gradient(to right,#38bdf8,#a855f7,#f472b6);
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+        }
+
+        .card{
+            background:rgba(255,255,255,0.08);
+            border:1px solid rgba(255,255,255,0.12);
+            backdrop-filter:blur(10px);
+            border-radius:25px;
+            padding:35px;
+            margin-bottom:30px;
+            transition:0.4s;
+            box-shadow:0 10px 30px rgba(0,0,0,0.35);
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 15px 35px rgba(0,0,0,0.5);
+        }
+
+        h2{
+            color:#38bdf8;
+            margin-bottom:20px;
+            font-size:2rem;
+        }
+
+        p{
+            color:#e2e8f0;
+            line-height:1.9;
+            font-size:1.05rem;
+            margin-bottom:18px;
+        }
+
+        .highlight{
+            color:#facc15;
+            font-weight:600;
+        }
+
+        .web-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .web-box{
+            background:rgba(255,255,255,0.06);
+            padding:25px;
+            border-radius:18px;
+            text-align:center;
+            transition:0.4s;
+            border:1px solid rgba(255,255,255,0.08);
+        }
+
+        .web-box:hover{
+            transform:scale(1.05);
+            background:rgba(56,189,248,0.2);
+        }
+
+        .web-box h3{
+            margin-bottom:15px;
+            color:#f472b6;
+            font-size:1.4rem;
+        }
+
+        .emoji{
+            font-size:2rem;
+            margin-bottom:10px;
+            display:block;
+        }
+
+        .footer{
+            text-align:center;
+            margin-top:25px;
+            color:#cbd5e1;
+            font-size:0.95rem;
+        }
+
+        @media(max-width:768px){
+
+            body{
+                padding:20px;
+            }
+
+            .main-title{
+                font-size:2.2rem;
+            }
+
+            h2{
+                font-size:1.6rem;
+            }
+
+            p{
+                font-size:1rem;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Main Heading -->
+        <h1 class="main-title">
+            🌐 Assignment 2: Web Concepts 🌐
+        </h1>
+
+        <!-- Internet vs WWW -->
+        <div class="card">
+
+            <h2>🔍 1. Internet vs WWW</h2>
+
+            <p>
+                <span class="highlight">Internet:</span> 
+                The Internet is a global network of computers and devices 
+                connected together. It works like the roads and highways 
+                of a big smart city.
+            </p>
+
+            <p>
+                <span class="highlight">WWW (World Wide Web):</span> 
+                The World Wide Web is the collection of websites and 
+                information that travels through the Internet. 
+                It is like the cars moving on those roads.
+            </p>
+
+        </div>
+
+        <!-- Generations of Web -->
+        <div class="card">
+
+            <h2>🚀 2. Generations of the Web</h2>
+
+            <div class="web-grid">
+
+                <div class="web-box">
+
+                    <span class="emoji">📖</span>
+
+                    <h3>Web 1.0</h3>
+
+                    <p>
+                        Static websites with simple reading content only.
+                    </p>
+
+                </div>
+
+                <div class="web-box">
+
+                    <span class="emoji">💬</span>
+
+                    <h3>Web 2.0</h3>
+
+                    <p>
+                        Interactive and social web like YouTube and Facebook.
+                    </p>
+
+                </div>
+
+                <div class="web-box">
+
+                    <span class="emoji">🤖</span>
+
+                    <h3>Web 3.0</h3>
+
+                    <p>
+                        Intelligent systems using AI and smart semantic data.
+                    </p>
+
+                </div>
+
+                <div class="web-box">
+
+                    <span class="emoji">🧠</span>
+
+                    <h3>Web 4.0</h3>
+
+                    <p>
+                        Human-machine interaction with smart assistants.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            Made with ❤️ using HTML & CSS
+        </div>
+
+    </div>
+
+</body>
+</html>
